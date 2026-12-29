@@ -1,6 +1,9 @@
 # jenkins-vm-deploy
 
+
+
 pipeline {
+   
     agent any
 
     environment {
@@ -45,4 +48,4 @@ pipeline {
             echo 'Deployment failed. Check Console Output.'
         }
     }
-}
+    }
