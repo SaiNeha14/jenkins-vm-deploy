@@ -1,9 +1,4 @@
-# jenkins-vm-deploy
-
-
-
 pipeline {
-   
     agent any
 
     environment {
@@ -16,7 +11,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com'
+                git branch: 'main', url: 'https://github.com' + '/SaiNeha14/jenkins-vm-deploy.git'
             }
         }
 
@@ -48,4 +43,4 @@ pipeline {
             echo 'Deployment failed. Check Console Output.'
         }
     }
-    }
+}
